@@ -1,0 +1,16 @@
+{
+  "name": "playwright-cucumber",
+  "version": "1.0.0",
+  "description": "Playwright + Cucumber (BDD) tests for testautomationpractice.blogspot.com",
+  "scripts": {
+    "install:browsers": "npx playwright install chromium",
+    "test": "cucumber-js",
+    "test:headless": "cross-env HEADLESS=true cucumber-js",
+    "test:smoke": "cucumber-js --tags @smoke"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.0",
+    "@playwright/test": "^1.48.0",
+    "cross-env": "^7.0.3"
+  }
+}
